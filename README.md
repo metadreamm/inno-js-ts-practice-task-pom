@@ -8,7 +8,7 @@ Automation tests for [Swag Labs](https://www.saucedemo.com/) using Selenium WebD
 - Inventory Page
 - Inventory Item Page
 - Cart Page
-- Checkout (bonus)
+- Checkout Page
 
 ## Setup
 
