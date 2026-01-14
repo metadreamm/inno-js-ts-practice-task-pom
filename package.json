@@ -1,0 +1,16 @@
+{
+  "name": "inno-js-ts-practice-task",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node tests/login.test.js && node tests/inventory.test.js && node tests/inventory-item.test.js && node tests/cart.test.js && node tests/checkout.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chromedriver": "^143.0.4",
+    "selenium-webdriver": "^4.39.0"
+  }
+}
